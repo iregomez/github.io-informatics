@@ -1,0 +1,24 @@
+body {
+  font-family: "Times New Roman", serif;
+  background-color: #FFF0F5;
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 16px;
+}
+
+h1 {
+  color: #B03060;
+}
+
+.my-work {
+
+}
+
+.work-card {
+
+}
+
+a {
+  color: #B03060;
+  font-weight: bold;
+}
